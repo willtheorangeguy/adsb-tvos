@@ -52,7 +52,7 @@ jobs:
     needs: build
     steps:
       - name: Download release assets
-        uses: actions/download-artifact@v7
+        uses: actions/download-artifact@v8
         with:
           name: release-assets
           path: release-assets
